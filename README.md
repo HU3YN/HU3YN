@@ -1,54 +1,54 @@
-# Huey Nguyen
+<p align="center"><img src="assets/banner.png" alt="Huey Nguyen, Computer Engineering at San Jose State" width="100%"></p>
 
-I build and repair PCs and servers. Next, I want to work on the chips inside them.
+<p align="center"><a href="https://hu3yn.github.io"><img src="https://img.shields.io/badge/Portfolio-c15f3c?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a> <a href="https://hu3yn.github.io/Huey_Nguyen_Resume.pdf"><img src="https://img.shields.io/badge/Resume_%28PDF%29-1c1b19?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Resume (PDF)"></a> <a href="https://www.linkedin.com/in/hueyynguyen"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="mailto:hueynguyen.contact@gmail.com"><img src="https://img.shields.io/badge/Email-44423d?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a></p>
 
-Computer Engineering at **San Jose State University** (B.S., projected Dec 2027) and computer systems technician at KT Electronics in San Jose, CA. Looking for a **summer 2027 internship**.
+<p align="center"><img src="https://img.shields.io/badge/Open_to_Summer_2027_internships-c15f3c?style=flat-square" alt="Open to Summer 2027 internships"> <img src="https://img.shields.io/badge/San_Jose%2C_CA-44423d?style=flat-square" alt="San Jose, CA"> <img src="https://img.shields.io/badge/B.S._Computer_Engineering%2C_Dec_2027-44423d?style=flat-square" alt="B.S. Computer Engineering, Dec 2027"></p>
 
-**Portfolio:** [hu3yn.github.io](https://hu3yn.github.io)
+### About me
+I build and repair PCs and servers as a computer systems technician at KT Electronics. Next, I want to work on the chips inside them. At San Jose State I write Verilog for a Basys3 FPGA board and build data structures in C++.
 
-## Work
+### Quick facts
+| | |
+|---|---|
+| **Looking for** | Summer 2027 internship in chip or server hardware |
+| **School** | San Jose State University, B.S. Computer Engineering, Jan 2026 to Dec 2027 (projected), major GPA 3.7 |
+| **Before that** | De Anza College, A.S. Computer Science and A.S. Mathematics (Dec 2025) · Evergreen Valley College, circuit analysis (Jan to Jun 2026) |
+| **Work** | Computer Systems Technician, KT Electronics (Jan 2025 to present) |
 
-**Computer Systems Technician, KT Electronics** (Jan 2025 to present): I build gaming PCs and workstations and work on servers and laptops, from new builds to broken systems.
+### Skills
+<img src="https://img.shields.io/badge/Verilog-1c1b19?style=flat-square" alt="Verilog"> <img src="https://img.shields.io/badge/Vivado-1c1b19?style=flat-square&logo=amd&logoColor=white" alt="Vivado"> <img src="https://img.shields.io/badge/Basys3_FPGA-1c1b19?style=flat-square&logo=xilinx&logoColor=white" alt="Basys3 FPGA"> <img src="https://img.shields.io/badge/LTspice-1c1b19?style=flat-square" alt="LTspice"> <img src="https://img.shields.io/badge/Oscilloscope-1c1b19?style=flat-square" alt="Oscilloscope"> <img src="https://img.shields.io/badge/Soldering-1c1b19?style=flat-square" alt="Soldering"><br>
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/x86_Assembly-6E4C13?style=flat-square" alt="x86 Assembly"> <img src="https://img.shields.io/badge/Java-B07219?style=flat-square&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/C-555555?style=flat-square&logo=c&logoColor=white" alt="C"><br>
+<img src="https://img.shields.io/badge/Linux-1c1b19?style=flat-square&logo=linux&logoColor=white" alt="Linux"> <img src="https://img.shields.io/badge/Git-1c1b19?style=flat-square&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/Docker-1c1b19?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/SQLite-1c1b19?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/FastAPI-1c1b19?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/PowerShell-1c1b19?style=flat-square&logo=gnubash&logoColor=white" alt="PowerShell">
 
+### Featured projects
+| Project | What it is | Built with |
+|---|---|---|
+| **[Spartan Maps](https://github.com/HU3YN/spartan-maps)** · Dec 2026 | Walking routes across San Jose State. My binary search tree autocompletes building names and my Dijkstra with a min-heap searches 6,212 walkway points: Engineering to MacQuarrie Hall, 475 m in 0.43 ms. | C++ |
+| **[Dual-Port RAM](https://github.com/HU3YN/cmpe125-labs/tree/main/lab8-dual-port-ram)** · Nov 2026 | Single-port, two-clock and true dual-port 128 x 8 memories. A full test fills all 128 addresses with random data and reads every one back with 0 errors. | Verilog |
+| **[32-bit ALU](https://github.com/HU3YN/cmpe125-labs/tree/main/lab7-alu)** · Nov 2026 | MIPS-style ALU from carry-lookahead adders, with carry, signed overflow and zero flags. Runs on a Basys3 board. | Verilog |
+| **[Vending Machine FSM](https://github.com/HU3YN/cmpe125-labs/tree/main/lab6-vending-machine)** · Nov 2026 | Mealy state machine on a Basys3 board that takes coins, dispenses at 25 cents and returns change. 55 test vectors. | Verilog |
+| **[Hash Table](https://github.com/HU3YN/cmpe126-labs/tree/main/lab7-hash-tables)** · Nov 2026 | Linear probing with probe counting and an insert that recycles deleted buckets: all 500 new students fit where plain insert failed 139. | C++ |
+| **[Carry-Lookahead Adder](https://github.com/HU3YN/cmpe125-labs/tree/main/lab4-5-cla-adder)** · Oct 2026 | 4-bit adder derived with K-maps, checked against all 512 input combinations. | Verilog |
+| **[Terrarium](https://github.com/HU3YN/tradingbotv4)** · Oct to Nov 2026 | Backtests 1,200 ETF strategy settings and paper trades the winner, with a 3D terrarium of frogs on top. Paper trading only. | Python, TypeScript |
+| **[VoyageAI Explorer](https://github.com/HU3YN/VoyageAI-Explorer)** · Dec 2025 to Jan 2026 | Travel planner where a master agent coordinates four agents over 476 cities and 2,489 activities. | Python, FastAPI |
+| **[Arduino Solar Tracker](https://github.com/HU3YN/Arduino-Solar-Tracker)** · Sep to Dec 2025 | Dual-axis tracker with 4 light sensors and 2 servos, team of six. I wired the circuit and modified the printed base. | Arduino, C++ |
+| **[GameStop Retail Interface](https://github.com/HU3YN/GameStop)** · Mar 2025 | Store app with BSTs, a hash table, a heap and linked lists, team of six. I wrote the Employee class. | Java |
+
+In progress: **PC Doctor**, a tool that diagnoses Windows PCs the way a technician would and keeps a work log of every repair.
+
+### Experience
+**Computer Systems Technician, KT Electronics** · Jan 2025 to present
 - 30 to 40 systems a week get OS installs and hardware checks from my PowerShell scripts
 - 50+ builds a month where I work through diagnostic logs and memory problems to find hardware faults
 - 20% fewer repeat system failures after I set up a standard debugging process and written hardware checks
 
-**Sales and Hardware Logistics Intern, KT Electronics** (May 2024 to Aug 2024): I listed about 300 devices on eBay and ran Python stress tests before shipping, and returns dropped 15% over the summer.
+**Sales and Hardware Logistics Intern, KT Electronics** · May 2024 to Aug 2024
+- Listed about 300 devices on eBay and ran Python stress tests before shipping; returns dropped 15% over the summer
 
-## Projects
+### Coursework
+- **[Digital logic labs](https://github.com/HU3YN/cmpe125-labs)**: adders, a hex decoder, flip-flops, a Gray code counter, state machines, an ALU and RAM on a Basys3 board
+- **[C++ data structures labs](https://github.com/HU3YN/cmpe126-labs)**: linked lists, recursion, stacks, queues, hash tables, binary search trees, heaps and graphs
+- **[x86 assembly survey program](https://github.com/HU3YN/cmpe102-asm-survey)**: C++ and x86 assembly (MASM, Irvine32) through `extern "C"`
+- **Circuit analysis**: 70+ LTspice schematics, 30+ Tinkercad simulations and 10+ labs, each built in Tinkercad first and then on a breadboard
 
-- **[Spartan Maps](https://github.com/HU3YN/spartan-maps)** (Dec 2026): a walking-route map for San Jose State. Building names autocomplete from my binary search tree, and my Dijkstra and min-heap find the shortest route over 6,212 walkway points. Engineering Building to MacQuarrie Hall: 475 m in 0.43 ms. C++.
-- **[Dual-Port RAM](https://github.com/HU3YN/cmpe125-labs/tree/main/lab8-dual-port-ram)** (Nov 2026): single-port, two-clock and true dual-port 128 x 8 memories in Verilog. A full test fills all 128 addresses with random data and reads every one back with 0 errors.
-- **[32-bit ALU](https://github.com/HU3YN/cmpe125-labs/tree/main/lab7-alu)** (Nov 2026): a MIPS-style ALU in Verilog built from carry-lookahead adders, with carry, signed overflow and zero flags. Runs on a Basys3 board.
-- **[Vending Machine FSM](https://github.com/HU3YN/cmpe125-labs/tree/main/lab6-vending-machine)** (Nov 2026): a Mealy state machine in Verilog on a Basys3 FPGA board. Takes nickels, dimes and quarters, dispenses at 25 cents and returns change. Debounced buttons, checked with 55 test vectors.
-- **[4-bit Carry-Lookahead Adder](https://github.com/HU3YN/cmpe125-labs/tree/main/lab4-5-cla-adder)** (Oct 2026): Verilog on a Basys3 board, checked against all 512 input combinations.
-- **[VoyageAI Explorer](https://github.com/HU3YN/VoyageAI-Explorer)** (Dec 2025 to Jan 2026): a solo travel-planning web app. A master agent coordinates four agents (preference, destination, itinerary, explanation) over a SQLite database of 476 cities and 2,489 activities. Python, FastAPI, OpenAI API, Docker. The live demo runs in demo mode only.
-- **[Arduino Solar Tracker](https://github.com/HU3YN/Arduino-Solar-Tracker)** (Sep to Dec 2025): a dual-axis tracker built by a six-person team. It follows a light source with 4 light sensors and 2 servos. I wired the circuit, printed and modified the base, and worked on the Arduino code with two teammates.
-- **[GameStop Retail Interface](https://github.com/HU3YN/GameStop)** (Mar 2025): a Java console store app built by a six-person team. It uses binary search trees, a hash table, a heap and linked lists. I wrote the Employee class and helped plan the structure.
-
-## Coursework
-
-- **[Digital logic labs](https://github.com/HU3YN/cmpe125-labs)**: Verilog in Vivado on a Basys3 FPGA board. Adders, a hex decoder, flip-flops, a Gray code counter, state machines, an ALU and RAM.
-- **[C++ data structures labs](https://github.com/HU3YN/cmpe126-labs)**: classes, templates, linked lists, recursion, stacks, queues, deques, hash tables, binary search trees, heaps and graphs.
-- **[x86 assembly survey program](https://github.com/HU3YN/cmpe102-asm-survey)**: C++ and x86 assembly (MASM, Irvine32) working together through `extern "C"`.
-- **Circuit analysis**: 70+ LTspice schematics, 30+ Tinkercad simulations and 10+ labs, each circuit built in Tinkercad first and then on a real breadboard.
-
-## What I work with
-
-| Level | Skills |
-|---|---|
-| Strong | x86 assembly (MASM, Irvine32), C++, Java, Linux |
-| Working | Verilog, Vivado, Basys3 FPGA, Python, Git, SQLite, Docker, LTspice, GNU Octave, Tinkercad, oscilloscope |
-| Exposure | Logic analyzer, C |
-| Hands-on | PC and workstation builds, server and laptop repair, soldering, 3D printing, CAD in Onshape |
-
-## Education
-
-- **San Jose State University**: B.S. Computer Engineering, Jan 2026 to Dec 2027 (projected)
-- **Evergreen Valley College**: circuit analysis, Jan to Jun 2026
-- **De Anza College**: A.S. Computer Science and A.S. Mathematics, awarded Dec 2025
-
-## Contact
-
-[Email](mailto:hueynguyen.contact@gmail.com) · [LinkedIn](https://www.linkedin.com/in/hueyynguyen) · [Portfolio](https://hu3yn.github.io)
+<p align="center"><a href="https://hu3yn.github.io">See demos of these projects on my portfolio</a></p>

@@ -18,7 +18,10 @@ Computer Engineering at **San Jose State University** (B.S., projected Dec 2027)
 
 ## Projects
 
-- **Vending Machine FSM** (Nov 2026): a Mealy state machine in Verilog on a Basys3 FPGA board. Takes nickels, dimes and quarters, dispenses at 25 cents and returns change. Debounced buttons, checked with 55 test vectors.
+- **[Spartan Maps](https://github.com/HU3YN/spartan-maps)** (Dec 2026): a walking-route map for San Jose State. Building names autocomplete from my binary search tree, and my Dijkstra and min-heap find the shortest route over 6,212 walkway points. Engineering Building to MacQuarrie Hall: 475 m in 0.43 ms. C++.
+- **[Dual-Port RAM](https://github.com/HU3YN/cmpe125-labs/tree/main/lab8-dual-port-ram)** (Nov 2026): single-port, two-clock and true dual-port 128 x 8 memories in Verilog. A full test fills all 128 addresses with random data and reads every one back with 0 errors.
+- **[32-bit ALU](https://github.com/HU3YN/cmpe125-labs/tree/main/lab7-alu)** (Nov 2026): a MIPS-style ALU in Verilog built from carry-lookahead adders, with carry, signed overflow and zero flags. Runs on a Basys3 board.
+- **[Vending Machine FSM](https://github.com/HU3YN/cmpe125-labs/tree/main/lab6-vending-machine)** (Nov 2026): a Mealy state machine in Verilog on a Basys3 FPGA board. Takes nickels, dimes and quarters, dispenses at 25 cents and returns change. Debounced buttons, checked with 55 test vectors.
 - **[4-bit Carry-Lookahead Adder](https://github.com/HU3YN/cmpe125-labs/tree/main/lab4-5-cla-adder)** (Oct 2026): Verilog on a Basys3 board, checked against all 512 input combinations.
 - **[VoyageAI Explorer](https://github.com/HU3YN/VoyageAI-Explorer)** (Dec 2025 to Jan 2026): a solo travel-planning web app. A master agent coordinates four agents (preference, destination, itinerary, explanation) over a SQLite database of 476 cities and 2,489 activities. Python, FastAPI, OpenAI API, Docker. The live demo runs in demo mode only.
 - **[Arduino Solar Tracker](https://github.com/HU3YN/Arduino-Solar-Tracker)** (Sep to Dec 2025): a dual-axis tracker built by a six-person team. It follows a light source with 4 light sensors and 2 servos. I wired the circuit, printed and modified the base, and worked on the Arduino code with two teammates.
@@ -26,8 +29,8 @@ Computer Engineering at **San Jose State University** (B.S., projected Dec 2027)
 
 ## Coursework
 
-- **[Digital logic labs](https://github.com/HU3YN/cmpe125-labs)**: Verilog in Vivado on a Basys3 FPGA board. Adders, a hex decoder, flip-flops, a Gray code counter and state machines.
-- **[C++ data structures labs](https://github.com/HU3YN/cmpe126-labs)**: classes, templates, linked lists, recursion, stacks, queues and deques.
+- **[Digital logic labs](https://github.com/HU3YN/cmpe125-labs)**: Verilog in Vivado on a Basys3 FPGA board. Adders, a hex decoder, flip-flops, a Gray code counter, state machines, an ALU and RAM.
+- **[C++ data structures labs](https://github.com/HU3YN/cmpe126-labs)**: classes, templates, linked lists, recursion, stacks, queues, deques, hash tables, binary search trees, heaps and graphs.
 - **[x86 assembly survey program](https://github.com/HU3YN/cmpe102-asm-survey)**: C++ and x86 assembly (MASM, Irvine32) working together through `extern "C"`.
 - **Circuit analysis**: 70+ LTspice schematics, 30+ Tinkercad simulations and 10+ labs, each circuit built in Tinkercad first and then on a real breadboard.
 
